@@ -1,4 +1,3 @@
-<!-- auto --> (bước 1 tự sinh file này; viết phần nhận xét của bạn ở cuối rồi xoá dòng auto)
 # Mask audit · A-0002 · decision 3/4
 
 Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
@@ -41,4 +40,4 @@ Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
 
 ## Nhận xét của bạn
 
-<!-- 3–5 câu: phần nào bị loại, vì sao tool result không được tính loss, điều gì xảy ra nếu dùng mode "everything". -->
+Ở chế độ `decision`, chỉ 37 trong tổng số 1194 token (~3,1%) được tính loss, gồm lời gọi `assign_vehicle` cho lô `LX-0260` và token kết thúc lượt. Lời gọi `find_vehicles` ở lượt trước và danh sách xe mà công cụ trả về được giữ làm ngữ cảnh để mô hình chọn xe. Phản hồi công cụ được loại khỏi loss vì dữ liệu đó do môi trường cung cấp, còn mục tiêu huấn luyện ở mẫu này là quyết định của trợ lý. Nếu dùng chế độ `everything`, cả 1194 token đều được tính loss, khiến mô hình học cả cách sinh lại phản hồi của công cụ. Prompt inference là tiền tố của mẫu huấn luyện ở quyết định đang kiểm tra, còn khi render cả trajectory thì điều kiện này chỉ đúng ở 1/4 lượt.
