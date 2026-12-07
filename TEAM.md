@@ -1,27 +1,13 @@
-# LAB 21 · Nhóm
+# LAB 21 · Bài cá nhân
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Lớp L3B · Repo `K5-L3B-Track3-Day21-DoTrieuDucPhuong-2A202603843-LoRASFT`
 
-| STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
-|---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| Thành viên | MSSV | Vai trò | Nộp link LMS |
+|---|---|---|---|
+| DoTrieuDucPhuong | 2A202603843 | Thành viên  | Đã nộp |
 
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+## DoTrieuDucPhuong-2A202603843
 
-# Cá nhân
-
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
-
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- **CP1–CP2.** Kiểm tra mask ở một quyết định gọi công cụ và huấn luyện LoRA cho contract tool trên dữ liệu LogiX.
+- **CP3–CP4.** So sánh adapter với base trên tool và SQL. Export mô hình sang GGUF và đánh giá lại ba bản F16, Q8_0 và Q4_K_M trên cùng tập con dev.
+- **Đóng góp cá nhân** 100%.
